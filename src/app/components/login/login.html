@@ -1,0 +1,39 @@
+<div class="login-container">
+
+    <div class="login-box">
+
+        <h2>Event Registration Portal</h2>
+
+        <form [formGroup]="loginForm" (ngSubmit)="login()">
+
+            <div class="input-box">
+
+                <label>Username</label>
+
+                <input
+                    type="text"
+                    formControlName="username"
+                    placeholder="Enter Username">
+
+            </div>
+
+            <div class="input-box">
+
+                <label>Password</label>
+
+                <input
+                    type="password"
+                    formControlName="password"
+                    placeholder="Enter Password">
+
+            </div>
+
+            <button type="submit">
+                Login
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
